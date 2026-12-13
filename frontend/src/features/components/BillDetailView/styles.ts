@@ -1,0 +1,83 @@
+import { createStyles, themeTokens } from 'shared/styles'
+
+export const billDetailViewStyles = createStyles({
+  topBar: {
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    flexWrap: 'wrap',
+    gap: '12px',
+    marginBottom: '20px',
+  },
+  actionRow: {
+    display: 'flex',
+    flexWrap: 'wrap',
+    gap: '8px',
+  },
+  grid: {
+    display: 'grid',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))',
+    gap: '20px',
+    alignItems: 'start',
+  },
+  row: {
+    display: 'flex',
+    justifyContent: 'space-between',
+    padding: '8px 0',
+    fontSize: '14px',
+    borderBottom: `1px solid ${themeTokens.border.main}`,
+  },
+  totalRow: {
+    display: 'flex',
+    justifyContent: 'space-between',
+    padding: '12px 0 4px',
+    fontSize: '17px',
+    fontWeight: 800,
+    color: themeTokens.text.primary,
+  },
+  photoGrid: {
+    display: 'grid',
+    gridTemplateColumns: '1fr 1fr',
+    gap: '12px',
+    marginTop: '14px',
+  },
+  photoBox: {
+    border: `1px solid ${themeTokens.border.main}`,
+    borderRadius: themeTokens.radius.sm,
+    padding: '8px',
+    textAlign: 'center',
+  },
+  photoImg: {
+    width: '100%',
+    maxHeight: '180px',
+    objectFit: 'cover',
+    borderRadius: themeTokens.radius.sm,
+    marginTop: '6px',
+    cursor: 'zoom-in',
+  },
+  formulaBox: {
+    marginTop: '14px',
+    padding: '10px 12px',
+    borderRadius: themeTokens.radius.sm,
+    backgroundColor: themeTokens.info.light,
+    color: themeTokens.info.text,
+    fontSize: '12px',
+    lineHeight: 1.6,
+  },
+  form: {
+    display: 'flex',
+    flexDirection: 'column',
+    gap: '12px',
+    marginBottom: '18px',
+  },
+  paymentItem: {
+    display: 'flex',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    padding: '10px',
+    borderRadius: themeTokens.radius.sm,
+    border: `1px solid ${themeTokens.border.main}`,
+    backgroundColor: themeTokens.background.paper,
+    marginBottom: '8px',
+  },
+})

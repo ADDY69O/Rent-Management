@@ -1,0 +1,75 @@
+import { createStyles, themeTokens } from 'shared/styles'
+
+export const adminLayoutStyles = createStyles({
+  shell: {
+    display: 'flex',
+    minHeight: '100vh',
+    backgroundColor: themeTokens.background.paper,
+  },
+  sidebar: {
+    width: '240px',
+    flexShrink: 0,
+    backgroundColor: themeTokens.background.default,
+    borderRight: `1px solid ${themeTokens.border.main}`,
+    display: 'flex',
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+    padding: '20px 14px',
+  },
+  brand: {
+    display: 'flex',
+    alignItems: 'center',
+    gap: '8px',
+    fontSize: '18px',
+    fontWeight: 800,
+    color: themeTokens.highlight.main,
+    padding: '4px 10px 20px',
+    letterSpacing: '-0.02em',
+  },
+  brandIcon: {
+    width: '26px',
+    height: '26px',
+    borderRadius: '6px',
+  },
+  navList: {
+    display: 'flex',
+    flexDirection: 'column',
+    gap: '4px',
+  },
+  navLink: {
+    display: 'flex',
+    alignItems: 'center',
+    gap: '10px',
+    padding: '10px 12px',
+    borderRadius: themeTokens.radius.sm,
+    fontSize: '14px',
+    fontWeight: 500,
+    color: themeTokens.text.secondary,
+  },
+  navLinkActive: {
+    backgroundColor: themeTokens.highlight.light,
+    color: themeTokens.highlight.main,
+    fontWeight: 600,
+  },
+  footer: {
+    display: 'flex',
+    flexDirection: 'column',
+    gap: '8px',
+    borderTop: `1px solid ${themeTokens.border.main}`,
+    paddingTop: '14px',
+  },
+  adminName: {
+    fontSize: '13px',
+    fontWeight: 600,
+    color: themeTokens.text.primary,
+    padding: '0 8px',
+    textAlign: 'center',
+  },
+  main: {
+    flex: 1,
+    padding: '28px 32px',
+    maxWidth: '1240px',
+    width: '100%',
+    margin: '0 auto',
+  },
+})

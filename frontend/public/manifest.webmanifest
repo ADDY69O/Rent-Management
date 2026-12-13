@@ -1,0 +1,19 @@
+{
+  "name": "RentManager — Rent & Utility Management",
+  "short_name": "RentManager",
+  "description": "Manage rooms, tenants, electricity meter readings, rent receipts, and payments.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#2563eb",
+  "background_color": "#f4f6f9",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
